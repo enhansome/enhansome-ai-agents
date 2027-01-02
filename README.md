@@ -50,14 +50,14 @@ We structured the list into two parts:
 
 To filter the products by categories and use-cases, see the 🌟 [web version of this list](https://e2b.dev/ai-agents?utm_source=github\&utm_medium=referral\&utm_campaign=readme\&utm_content=awesome-ai-agents). 🌟
 
-The list is done according to our best knowledge, although definitely not comprehensive. Check out also [the Awesome List of SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents) ⭐ 1,254 | 🐛 375 | 📅 2026-07-09.
+The list is done according to our best knowledge, although definitely not comprehensive. Check out also [the Awesome List of SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents) ⭐ 1,255 | 🐛 376 | 📅 2026-07-09.
 Discussion and feedback appreciated! :heart:
 
 ## Have anything to add?
 
 Create a pull request or fill in this [form](https://forms.gle/UXQFCogLYrPFvfoUA). Please keep the alphabetical order and in the correct category.
 
-For adding AI agents'-related SDKs, frameworks and tools, please visit [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents) ⭐ 1,254 | 🐛 375 | 📅 2026-07-09. This list is only for AI assistants and agents.
+For adding AI agents'-related SDKs, frameworks and tools, please visit [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents) ⭐ 1,255 | 🐛 376 | 📅 2026-07-09. This list is only for AI assistants and agents.
 
 <!---
 ## Who's behind this?
@@ -67,13 +67,13 @@ This list is made by the team behind [e2b](https://github.com/e2b-dev/e2b). E2b 
 ## Check out E2B - Code Interpreting for AI apps
 
 * Check out [Code Interpreter SDK](https://docs.e2b.dev/?utm_source=github\&utm_medium=referral\&utm_campaign=readme\&utm_content=awesome-ai-agents)
-* Explore examples in [E2B Cookbook](https://github.com/e2b-dev/e2b-cookbook) ⭐ 1,444 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-22
+* Explore examples in [E2B Cookbook](https://github.com/e2b-dev/e2b-cookbook) ⭐ 1,444 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-31
 * Read our [docs](https://docs.e2b.dev/?utm_source=github\&utm_medium=referral\&utm_campaign=readme\&utm_content=awesome-ai-agents)
 * Contact us at <hello@e2b.dev> or [on Discord](https://discord.gg/35NF4Y8WSE). Follow us on [X (Twitter)](https://twitter.com/e2b)
 
 # Awesome Open-source projects with stars
 
-## [Adala](https://github.com/HumanSignal/Adala) ⭐ 1,653 | 🐛 45 | 🌐 Python | 📅 2026-12-28
+## [Adala](https://github.com/HumanSignal/Adala) ⭐ 1,653 | 🐛 44 | 🌐 Python | 📅 2026-12-30
 
 Adala: Autonomous Data (Labeling) Agent framework
 
@@ -96,13 +96,13 @@ General purpose, Build your own, Multi-agent
 
 ### Links
 
-* [GitHub](https://github.com/HumanSignal/Adala) ⭐ 1,653 | 🐛 45 | 🌐 Python | 📅 2026-12-28
+* [GitHub](https://github.com/HumanSignal/Adala) ⭐ 1,653 | 🐛 44 | 🌐 Python | 📅 2026-12-30
 * [Documentation](https://humansignal.github.io/Adala/)
 * [Discord](https://discord.gg/QBtgTbXTgU)
 
 </details>
 
-## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec) ⭐ 511 | 🐛 4 | 🌐 Python | 📅 2024-07-07
+## [Agent4Rec](https://github.com/LehengTHU/Agent4Rec) ⭐ 512 | 🐛 4 | 🌐 Python | 📅 2024-07-07
 
 Recommender system simulator with 1,000 agents
 
@@ -258,7 +258,7 @@ General purpose, Build your own, Multi-agent
 
 </details>
 
-## [AgentVerse](https://github.com/OpenBMB/AgentVerse) ⭐ 5,185 | 🐛 42 | 🌐 JavaScript | 📅 2024-09-09
+## [AgentVerse](https://github.com/OpenBMB/AgentVerse) ⭐ 5,187 | 🐛 42 | 🌐 JavaScript | 📅 2024-09-09
 
 Platform for task-solving & simulation agents
 
@@ -311,7 +311,7 @@ Multi-agent, Build-your-own
 
 </details>
 
-## [Aider](https://github.com/paul-gauthier/aider) ⭐ 50,651 | 🐛 2,104 | 🌐 Python | 📅 2026-05-22
+## [Aider](https://github.com/paul-gauthier/aider) ⭐ 50,679 | 🐛 2,101 | 🌐 Python | 📅 2026-05-22
 
 Use command line to edit code in your local repo
 
@@ -414,8 +414,8 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/Significant-Gravitas/AutoGPT/?utm_source=awesome-ai-agents) ⭐ 188,820 | 🐛 803 | 🌐 Python | 📅 2026-12-30
-* [License: PolyForm Shield 1.0.0 (source-available platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents) ⭐ 188,820 | 🐛 803 | 🌐 Python | 📅 2026-12-30
+* [GitHub](https://github.com/Significant-Gravitas/AutoGPT/?utm_source=awesome-ai-agents) ⭐ 188,880 | 🐛 791 | 🌐 Python | 📅 2027-01-02
+* [License: PolyForm Shield 1.0.0 (source-available platform), MIT (classic)](https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE/?utm_source=awesome-ai-agents) ⭐ 188,880 | 🐛 791 | 🌐 Python | 📅 2027-01-02
 * [Twitter](https://twitter.com/Auto_GPT/?utm_source=awesome-ai-agents)
 * [Facebook](https://www.facebook.com/groups/1330282574368178/?utm_source=awesome-ai-agents)
 * [Linkedin](https://www.linkedin.com/company/autogpt/?utm_source=awesome-ai-agents)
@@ -522,7 +522,7 @@ HR, Business intelligence, Productivity
 
 </details>
 
-## [BabyAGI](https://github.com/yoheinakajima/babyagi) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+## [BabyAGI](https://github.com/yoheinakajima/babyagi) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 
 A simple framework for managing tasks using AI
 
@@ -576,7 +576,7 @@ General purpose, Productivity
 
 ### Links
 
-* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyBeeAGI.py) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyBeeAGI.py) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 * [Tweet](https://twitter.com/yoheinakajima/status/1652732735344246784)
 * [Replit](https://replit.com/@YoheiNakajima/BabyBeeAGI?v=1)
 * Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
@@ -617,7 +617,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyCatAGI.py) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyCatAGI.py) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 * [Tweet](https://twitter.com/yoheinakajima/status/1657448504112091136)
 * [Replit](https://replit.com/@YoheiNakajima/BabyCatAGI)
 * Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
@@ -651,7 +651,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyDeerAGI.py) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyDeerAGI.py) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 * [Tweet](https://twitter.com/yoheinakajima/status/1666313838868992001)
 * [Replit](https://replit.com/@YoheiNakajima/BabyDeerAGI)
 * Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
@@ -680,7 +680,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyElfAGI/main.py) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+* [GitHub](https://github.com/yoheinakajima/babyagi/blob/main/classic/BabyElfAGI/main.py) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 * [Tweet](https://twitter.com/yoheinakajima/status/1678443482866933760)
 * [Replit](https://replit.com/@YoheiNakajima/BabyElfAGI)
 * Author: [@yoheinakajima](https://twitter.com/yoheinakajima) (Twitter)
@@ -701,7 +701,7 @@ General purpose, Coding
 
 ### Description
 
-* An AI agent based on @yoheinakajima's [BabyAGI](https://github.com/yoheinakajima/babyagi) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31 which executes shell commands
+* An AI agent based on @yoheinakajima's [BabyAGI](https://github.com/yoheinakajima/babyagi) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31 which executes shell commands
 * gent designed to test what happens when you combine CLI and LLM, which are more traditional interfaces than GUI (created by @saten-private)
 * Automatic Programming, Successfully created an app automatically just by providing feedback. The procedure can be found [here](https://twitter.com/saten_work/status/1674855573412810753).
 * Automatic Environment Setup, Successfully installed a Flutter environment on Linux in a container, created the Flutter app, and launched it. The procedure can be found [here](https://twitter.com/saten_work/status/1667126272072491009).
@@ -716,7 +716,7 @@ General purpose, Coding
 
 </details>
 
-## [BabyFoxAGI](https://github.com/yoheinakajima/babyagi/tree/main/classic/babyfoxagi) ⭐ 22,372 | 🐛 29 | 🌐 Python | 📅 2026-01-31
+## [BabyFoxAGI](https://github.com/yoheinakajima/babyagi/tree/main/classic/babyfoxagi) ⭐ 22,368 | 🐛 29 | 🌐 Python | 📅 2026-01-31
 
 Mod of BabyAGI with a new parallel UI panel
 
@@ -751,7 +751,7 @@ General purpose
 
 </details>
 
-## [BambooAI](https://github.com/pgalko/BambooAI) ⭐ 864 | 🐛 18 | 🌐 Python | 📅 2026-12-29
+## [BambooAI](https://github.com/pgalko/BambooAI) ⭐ 864 | 🐛 18 | 🌐 Python | 📅 2026-12-30
 
 Data exploration and analysis for non-programmers
 
@@ -778,7 +778,7 @@ Data analysis
 
 ### Links
 
-* [GitHub](https://github.com/pgalko/BambooAI) ⭐ 864 | 🐛 18 | 🌐 Python | 📅 2026-12-29
+* [GitHub](https://github.com/pgalko/BambooAI) ⭐ 864 | 🐛 18 | 🌐 Python | 📅 2026-12-30
 * [Creators's Twitter](https://twitter.com/pgalko)
 
 </details>
@@ -939,18 +939,18 @@ Productivity
 
 ### Description
 
-* [GitHub](https://github.com/calcom/cal.com/tree/main/apps/ai) ⭐ 51,181 | 🐛 1,795 | 🌐 TypeScript | 📅 2026-12-25
+* [GitHub](https://github.com/calcom/cal.com/tree/main/apps/ai) ⭐ 51,227 | 🐛 1,792 | 🌐 TypeScript | 📅 2026-12-25
 * Cal.ai can book meetings, summarize your week, and find time with others based on natural language.
 * Responds flexibly to unseen tasks eg. "move my second-last meeting to tomorrow morning".
 * Uses GPT-4 and LangChain Agent Executor under the hood.
 
 ### Links
 
-* Authors: [Cal.com core team](https://github.com/calcom/cal.com/graphs/contributors) ⭐ 51,181 | 🐛 1,795 | 🌐 TypeScript | 📅 2026-12-25, [Dexter Storey](https://github.com/dexterstorey), [Ted Spare](https://github.com/tedspare)
+* Authors: [Cal.com core team](https://github.com/calcom/cal.com/graphs/contributors) ⭐ 51,227 | 🐛 1,792 | 🌐 TypeScript | 📅 2026-12-25, [Dexter Storey](https://github.com/dexterstorey), [Ted Spare](https://github.com/tedspare)
 
 </details>
 
-## [CAMEL](https://github.com/camel-ai/camel) ⭐ 18,177 | 🐛 776 | 🌐 Python | 📅 2026-12-21
+## [CAMEL](https://github.com/camel-ai/camel) ⭐ 18,180 | 🐛 778 | 🌐 Python | 📅 2026-12-30
 
 Architecture for “Mind” Exploration of agents
 
@@ -973,7 +973,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/camel-ai/camel) ⭐ 18,177 | 🐛 776 | 🌐 Python | 📅 2026-12-21
+* [GitHub](https://github.com/camel-ai/camel) ⭐ 18,180 | 🐛 778 | 🌐 Python | 📅 2026-12-30
 * [Web](https://www.camel-ai.org/)
 * [Paper - CAMEL: Communicative Agents for “Mind”
   Exploration of Large Scale Language Model Society](https://ghli.org/camel.pdf)
@@ -1007,14 +1007,14 @@ Design, Build-your-own, SDK for AI apps, Multi-agent
 
 ### Links
 
-* [GitHub](https://github.com/Farama-Foundation/chatarena) ⭐ 1,578 | 🐛 7 | 🌐 Python | 📅 2025-08-11
+* [GitHub](https://github.com/Farama-Foundation/chatarena) ⭐ 1,579 | 🐛 7 | 🌐 Python | 📅 2025-08-11
 * [Web](https://www.chatarena.org/)
 * [X](https://twitter.com/_chatarena)
 * [Slack channel](https://chatarena.slack.com/join/shared_invite/zt-1t5fpbiep-CbKucEHdJ5YeDLEpKWxDOg#/shared-invite/email)
 
 </details>
 
-## [ChatDev](https://github.com/OpenBMB/ChatDev) ⭐ 35,020 | 🐛 140 | 🌐 Python | 📅 2026-11-06
+## [ChatDev](https://github.com/OpenBMB/ChatDev) ⭐ 35,022 | 🐛 137 | 🌐 Python | 📅 2026-11-06
 
 Communicative agents for software development
 
@@ -1036,8 +1036,8 @@ Coding, Multi-agent
 
 ### Links
 
-* [Local demo](https://github.com/OpenBMB/ChatDev/blob/main/wiki.md#local-demo) ⭐ 35,020 | 🐛 140 | 🌐 Python | 📅 2026-11-06
-* [GitHub](https://github.com/OpenBMB/ChatDev) ⭐ 35,020 | 🐛 140 | 🌐 Python | 📅 2026-11-06
+* [Local demo](https://github.com/OpenBMB/ChatDev/blob/main/wiki.md#local-demo) ⭐ 35,022 | 🐛 137 | 🌐 Python | 📅 2026-11-06
+* [GitHub](https://github.com/OpenBMB/ChatDev) ⭐ 35,022 | 🐛 137 | 🌐 Python | 📅 2026-11-06
 * [Paper - ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924)
 
 </details>
@@ -1094,7 +1094,7 @@ Coding
 
 </details>
 
-## [CodeFuse-ChatBot](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,292 | 🐛 8 | 🌐 Python | 📅 2024-07-01
+## [CodeFuse-ChatBot](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,293 | 🐛 9 | 🌐 Python | 📅 2024-07-01
 
 Agent serving entire SW development lifecycle
 
@@ -1112,7 +1112,7 @@ Coding
 
 ### Links
 
-* [GitHub](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,292 | 🐛 8 | 🌐 Python | 📅 2024-07-01
+* [GitHub](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,293 | 🐛 9 | 🌐 Python | 📅 2024-07-01
 
 </details>
 
@@ -1185,14 +1185,14 @@ Coding
 
 ### Links
 
-* [GitHub](https://github.com/continuedev/continue) ⭐ 36,752 | 🐛 906 | 🌐 TypeScript | 📅 2026-12-28
+* [GitHub](https://github.com/continuedev/continue) ⭐ 36,769 | 🐛 910 | 🌐 TypeScript | 📅 2027-01-01
 * [Website](https://continue.dev/)
 * [Documentation](https://continue.dev/docs/intro)
 * [Twitter](https://twitter.com/continuedev)
 
 </details>
 
-## [CrewAI](https://github.com/joaomdmoura/crewai) ⭐ 62,396 | 🐛 1,982 | 🌐 Python | 📅 2026-12-30
+## [CrewAI](https://github.com/joaomdmoura/crewai) ⭐ 62,477 | 🐛 2,080 | 🌐 Python | 📅 2027-01-02
 
 Framework for orchestrating role-playing agents
 
@@ -1213,9 +1213,9 @@ Build-your-own, SDK for agents, Multi-agent
 
 ### Links
 
-* [GitHub](https://github.com/joaomdmoura/crewai) ⭐ 62,396 | 🐛 1,982 | 🌐 Python | 📅 2026-12-30
-* [Crew AI Wiki with examples and guides](https://github.com/joaomdmoura/CrewAI/wiki) ⭐ 62,396 | 🐛 1,982 | 🌐 Python | 📅 2026-12-30
-* [Docs](https://github.com/joaomdmoura/CrewAI/wiki) ⭐ 62,396 | 🐛 1,982 | 🌐 Python | 📅 2026-12-30
+* [GitHub](https://github.com/joaomdmoura/crewai) ⭐ 62,477 | 🐛 2,080 | 🌐 Python | 📅 2027-01-02
+* [Crew AI Wiki with examples and guides](https://github.com/joaomdmoura/CrewAI/wiki) ⭐ 62,477 | 🐛 2,080 | 🌐 Python | 📅 2027-01-02
+* [Docs](https://github.com/joaomdmoura/CrewAI/wiki) ⭐ 62,477 | 🐛 2,080 | 🌐 Python | 📅 2027-01-02
 * [Founder's X](https://twitter.com/joaomdmoura)
 * [Blog post: How to use Crew AI](https://crewai.net/posts/how-to-use-crew-ai)
 * [Discord](https://discord.com/invite/X4JWnZnxPb)
@@ -1355,7 +1355,7 @@ Coding, Multi-agent
 
 </details>
 
-## [Devika](https://github.com/stitionai/devika) ⭐ 19,541 | 🐛 202 | 🌐 Python | 📅 2025-09-25
+## [Devika](https://github.com/stitionai/devika) ⭐ 19,537 | 🐛 202 | 🌐 Python | 📅 2025-09-25
 
 Agentic AI Software Engineer
 
@@ -1374,11 +1374,11 @@ Coding, general purpose
 
 ### Links
 
-* [GitHub](https://github.com/stitionai/devika) ⭐ 19,541 | 🐛 202 | 🌐 Python | 📅 2025-09-25
+* [GitHub](https://github.com/stitionai/devika) ⭐ 19,537 | 🐛 202 | 🌐 Python | 📅 2025-09-25
 
 </details>
 
-## [Devon](https://github.com/entropy-research/Devon) ⭐ 3,450 | 🐛 26 | 🌐 Python | 📅 2025-05-26
+## [Devon](https://github.com/entropy-research/Devon) ⭐ 3,449 | 🐛 26 | 🌐 Python | 📅 2025-05-26
 
 Open-source Devin alternative
 
@@ -1396,7 +1396,7 @@ Coding, general purpose
 
 ### Links
 
-* [GitHub](https://github.com/entropy-research/Devon) ⭐ 3,450 | 🐛 26 | 🌐 Python | 📅 2025-05-26
+* [GitHub](https://github.com/entropy-research/Devon) ⭐ 3,449 | 🐛 26 | 🌐 Python | 📅 2025-05-26
 
 </details>
 
@@ -1433,7 +1433,7 @@ Welcome to the AI Driven Software Development Automation Solution, abbreviated a
 
 </details>
 
-## [dotagent](https://github.com/dot-agent/dotagent) ⭐ 2,346 | 🐛 23 | 🌐 Python | 📅 2024-05-01
+## [dotagent](https://github.com/dot-agent/dotagent) ⭐ 2,344 | 🐛 23 | 🌐 Python | 📅 2024-05-01
 
 Deploy agents on cloud, PCs, or mobile devices
 
@@ -1670,7 +1670,7 @@ General purpose
 
 </details>
 
-## [GPT Discord](https://github.com/Kav-K/GPTDiscord) ⭐ 1,849 | 🐛 45 | 🌐 Python | 📅 2026-12-15
+## [GPT Discord](https://github.com/Kav-K/GPTDiscord) ⭐ 1,848 | 🐛 45 | 🌐 Python | 📅 2026-12-15
 
 The ultimate AI agent integration for Discord
 
@@ -1693,7 +1693,7 @@ Content creation, Productivity, General purpose, Discord
 
 ### Links
 
-* [GitHub](https://github.com/Kav-K/GPTDiscord) ⭐ 1,849 | 🐛 45 | 🌐 Python | 📅 2026-12-15
+* [GitHub](https://github.com/Kav-K/GPTDiscord) ⭐ 1,848 | 🐛 45 | 🌐 Python | 📅 2026-12-15
 * [Kaveen Kumarasinghe - founder of GPT Discord - website](https://kaveenk.com/)
 * [Kaveen Kumarasinghe - founder of GPT Discord - LinkedIn](https://www.linkedin.com/in/kaveenk/)
 
@@ -1763,7 +1763,7 @@ GOT Migrate easily migrates your codebase from one framework or language to anot
 
 </details>
 
-## [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) ⭐ 33,604 | 🐛 262 | 🌐 Python | 📅 2026-06-18
+## [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) ⭐ 33,598 | 🐛 261 | 🌐 Python | 📅 2026-06-18
 
 Code the entire scalable app from scratch
 
@@ -1785,12 +1785,12 @@ GPT Pilot is an AI agent that codes the entire app as you oversee the code being
 
 ### Links
 
-* [GitHub](https://github.com/Pythagora-io/gpt-pilot) ⭐ 33,604 | 🐛 262 | 🌐 Python | 📅 2026-06-18
+* [GitHub](https://github.com/Pythagora-io/gpt-pilot) ⭐ 33,598 | 🐛 261 | 🌐 Python | 📅 2026-06-18
 * [Discord](https://discord.com/invite/HaqXugmxr9)
 
 </details>
 
-## [GPT Researcher](https://github.com/assafelovic/gpt-researcher) ⭐ 31,394 | 🐛 83 | 🌐 Python | 📅 2026-12-27
+## [GPT Researcher](https://github.com/assafelovic/gpt-researcher) ⭐ 31,436 | 🐛 108 | 🌐 Python | 📅 2026-12-31
 
 Agent that researches entire internet on any topic
 
@@ -1868,7 +1868,7 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 
 ### Links
 
-* [GitHub](https://github.com/metauto-ai/GPTSwarm) ⭐ 1,086 | 🐛 4 | 🌐 Python | 📅 2026-02-05
+* [GitHub](https://github.com/metauto-ai/GPTSwarm) ⭐ 1,087 | 🐛 4 | 🌐 Python | 📅 2026-02-05
 * [Web](https://gptswarm.org/)
 * [Founder's X (Twitter)](https://twitter.com/MingchenZhuge)
 
@@ -1910,7 +1910,7 @@ the design of agents, chains, tools, retrieval functions, and collaborative work
 
 </details>
 
-## [JARVIS](https://github.com/microsoft/JARVIS) ⭐ 26,023 | 🐛 4,431 | 🌐 Python | 📅 2025-07-29
+## [JARVIS](https://github.com/microsoft/JARVIS) ⭐ 26,044 | 🐛 4,433 | 🌐 Python | 📅 2025-07-29
 
 System that connects LLMs with the ML community
 
@@ -1937,7 +1937,7 @@ JARVIS is a system to connect LLMs with the ML community.
 
 </details>
 
-## [Langroid](https://github.com/langroid/langroid) ⭐ 4,162 | 🐛 55 | 🌐 Python | 📅 2026-12-29
+## [Langroid](https://github.com/langroid/langroid) ⭐ 4,162 | 🐛 51 | 🌐 Python | 📅 2027-01-01
 
 Multi-agent framework for building LLM apps
 
@@ -2005,7 +2005,7 @@ Lemon agent is a Plan-Validate-Solve (PVS) Agent for accurate, reliable and repr
 
 </details>
 
-## [LLM Agents](https://github.com/mpaepper/llm_agents) ⭐ 1,063 | 🐛 5 | 🌐 Python | 📅 2026-12-04
+## [LLM Agents](https://github.com/mpaepper/llm_agents) ⭐ 1,064 | 🐛 5 | 🌐 Python | 📅 2026-12-04
 
 Library for building agents, using tools, planning
 
@@ -2028,7 +2028,7 @@ A minimalistic library for building agents that leverage large language models t
 
 ### Links
 
-* [GitHub](https://github.com/mpaepper/llm_agents) ⭐ 1,063 | 🐛 5 | 🌐 Python | 📅 2026-12-04
+* [GitHub](https://github.com/mpaepper/llm_agents) ⭐ 1,064 | 🐛 5 | 🌐 Python | 📅 2026-12-04
 * [Blog](https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/)
 
 </details>
@@ -2058,13 +2058,13 @@ Build-your-own, no-code, web UI
 
 ### Links
 
-* [GitHub](https://github.com/trypromptly/LLMStack) ⭐ 2,307 | 🐛 28 | 🌐 Python | 📅 2024-12-11
+* [GitHub](https://github.com/trypromptly/LLMStack) ⭐ 2,306 | 🐛 28 | 🌐 Python | 📅 2024-12-11
 * [Web](https://llmstack.ai/)
 * [Blog](https://llmstack.ai/blog)
 
 </details>
 
-## [Local GPT](https://github.com/PromtEngineer/localGPT) ⭐ 22,181 | 🐛 23 | 🌐 Python | 📅 2026-12-27
+## [Local GPT](https://github.com/PromtEngineer/localGPT) ⭐ 22,179 | 🐛 23 | 🌐 Python | 📅 2026-12-27
 
 Chat with documents without compromising privacy
 
@@ -2091,13 +2091,13 @@ LocalGPT is an open-source initiative that allows you to converse with your docu
 
 ### Links
 
-* [GitHub](https://github.com/PromtEngineer/localGPT) ⭐ 22,181 | 🐛 23 | 🌐 Python | 📅 2026-12-27
+* [GitHub](https://github.com/PromtEngineer/localGPT) ⭐ 22,179 | 🐛 23 | 🌐 Python | 📅 2026-12-27
 * [Subreddit](https://www.reddit.com/r/LocalGPT/)
 * [YouTube - LocalGPT: OFFLINE CHAT FOR YOUR FILES \[Installation & Code Walkthrough\]](https://www.youtube.com/watch?v=MlyoObdIHyo\&ab_channel=PromptEngineering)
 
 </details>
 
-## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main) ⭐ 1,454 | 🐛 32 | 🌐 Python | 📅 2026-07-03
+## [Loop GPT](https://github.com/farizrahman4u/loopgpt/tree/main) ⭐ 1,455 | 🐛 32 | 🌐 Python | 📅 2026-07-03
 
 Re-implementation of AutoGPT as a Python package
 
@@ -2258,7 +2258,7 @@ Open Source Hybrid AI Search Engine, Instantly Get Accurate Answers from the Int
 
 </details>
 
-## [MemGPT](https://github.com/cpacker/MemGPT) ⭐ 25,872 | 🐛 0 | 📅 2026-10-18
+## [MemGPT](https://github.com/cpacker/MemGPT) ⭐ 25,886 | 🐛 0 | 📅 2026-10-18
 
 Memory management system, providing context to LLM
 
@@ -2311,7 +2311,7 @@ Unlike Copilot, Mentat coordinates edits across multiple locations and files. An
 
 </details>
 
-## [MetaGPT](https://github.com/geekan/MetaGPT) ⭐ 71,889 | 🐛 186 | 🌐 Python | 📅 2026-01-21
+## [MetaGPT](https://github.com/geekan/MetaGPT) ⭐ 71,909 | 🐛 184 | 🌐 Python | 📅 2026-01-21
 
 Agent framework returning Design, Tasks, or Repo
 
@@ -2336,14 +2336,14 @@ MetaGPT is a multi-agent framework that, given one line requirement, returns PRD
 
 ### Links
 
-* [GitHub](https://github.com/geekan/MetaGPT) ⭐ 71,889 | 🐛 186 | 🌐 Python | 📅 2026-01-21
+* [GitHub](https://github.com/geekan/MetaGPT) ⭐ 71,909 | 🐛 184 | 🌐 Python | 📅 2026-01-21
 * [Discord](https://discord.com/invite/4WdszVjv)
 * [Twitter](https://twitter.com/DeepWisdom2019)
 * [Paper - MetaGPT: Meta Programming for Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352)
 
 </details>
 
-## [Mini AGI](https://github.com/muellerberndt/mini-agi) ⭐ 2,925 | 🐛 13 | 🌐 Python | 📅 2026-11-03
+## [Mini AGI](https://github.com/muellerberndt/mini-agi) ⭐ 2,927 | 🐛 13 | 🌐 Python | 📅 2026-11-03
 
 General-purpose agent based on GPT-3.5 / GPT-4
 
@@ -2365,7 +2365,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/muellerberndt/mini-agi) ⭐ 2,925 | 🐛 13 | 🌐 Python | 📅 2026-11-03
+* [GitHub](https://github.com/muellerberndt/mini-agi) ⭐ 2,927 | 🐛 13 | 🌐 Python | 📅 2026-11-03
 
 </details>
 
@@ -2429,7 +2429,7 @@ General purpose
 
 </details>
 
-## [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter) ⭐ 306 | 🐛 2 | 🌐 Python | 📅 2026-10-20
+## [MutahunterAI](https://github.com/codeintegrity-ai/mutahunter) ⭐ 307 | 🐛 2 | 🌐 Python | 📅 2026-10-20
 
 MutahunterAI: Accelerate developer productivity and code security with our open-source AI
 
@@ -2452,8 +2452,8 @@ Developer tools, Software security, Multi-agent, General purpose
 
 ### Links
 
-* [Documentation](https://github.com/codeintegrity-ai/mutahunter?tab=readme-ov-file#mutahunter) ⭐ 306 | 🐛 2 | 🌐 Python | 📅 2026-10-20
-* [GitHub](https://github.com/codeintegrity-ai/mutahunter) ⭐ 306 | 🐛 2 | 🌐 Python | 📅 2026-10-20
+* [Documentation](https://github.com/codeintegrity-ai/mutahunter?tab=readme-ov-file#mutahunter) ⭐ 307 | 🐛 2 | 🌐 Python | 📅 2026-10-20
+* [GitHub](https://github.com/codeintegrity-ai/mutahunter) ⭐ 307 | 🐛 2 | 🌐 Python | 📅 2026-10-20
 * [Discord](https://discord.gg/9P5V9qmKJn)
 
 </details>
@@ -2488,7 +2488,7 @@ Science, Multimodal, Social, Multi-agent
 
 </details>
 
-## [OpenAgents](https://github.com/xlang-ai/OpenAgents) ⭐ 4,871 | 🐛 16 | 🌐 Python | 📅 2026-10-27
+## [OpenAgents](https://github.com/xlang-ai/OpenAgents) ⭐ 4,869 | 🐛 16 | 🌐 Python | 📅 2026-10-27
 
 Multi-agent general purpose platform
 
@@ -2518,7 +2518,7 @@ OpenAgents is an Open Platform for Language Agents in the Wild, ChatGPT Plus Rep
 
 ### Links
 
-* [GitHub](https://github.com/xlang-ai/OpenAgents) ⭐ 4,871 | 🐛 16 | 🌐 Python | 📅 2026-10-27
+* [GitHub](https://github.com/xlang-ai/OpenAgents) ⭐ 4,869 | 🐛 16 | 🌐 Python | 📅 2026-10-27
 * [Paper](https://arxiv.org/abs/2310.10634)
 * [Demo](https://chat.xlang.ai/)
 
@@ -2555,7 +2555,7 @@ OpenAGI is an open-source AGI R\&D platform that enables agents for both benchma
 
 </details>
 
-## [OpenDevin](https://github.com/OpenDevin/OpenDevin) ⭐ 96,685 | 🐛 1,556 | 🌐 TypeScript | 📅 2026-12-29
+## [OpenDevin](https://github.com/OpenDevin/OpenDevin) ⭐ 96,850 | 🐛 1,577 | 🌐 TypeScript | 📅 2027-01-02
 
 OpenDevin: Code Less, Make More
 
@@ -2574,7 +2574,7 @@ Coding, general purpose
 
 ### Links
 
-* [GitHub](https://github.com/OpenDevin/OpenDevin) ⭐ 96,685 | 🐛 1,556 | 🌐 TypeScript | 📅 2026-12-29
+* [GitHub](https://github.com/OpenDevin/OpenDevin) ⭐ 96,850 | 🐛 1,577 | 🌐 TypeScript | 📅 2027-01-02
 
 </details>
 
@@ -2600,7 +2600,7 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 ### Links
 
-* [GitHub](https://github.com/KillianLucas/open-interpreter) ⭐ 69,159 | 🐛 54 | 🌐 Rust | 📅 2026-12-28
+* [GitHub](https://github.com/KillianLucas/open-interpreter) ⭐ 69,186 | 🐛 61 | 🌐 Rust | 📅 2027-01-01
 * [Web](https://openinterpreter.com/)
 * [Author's Twitter](https://twitter.com/hellokillian)
 
@@ -2659,7 +2659,7 @@ Private GPT is A tool for private interaction with documents, without a need for
 
 ### Links
 
-* [GitHub](https://github.com/imartinez/privateGPT) ⭐ 57,701 | 🐛 71 | 🌐 Python | 📅 2026-12-29
+* [GitHub](https://github.com/imartinez/privateGPT) ⭐ 57,708 | 🐛 71 | 🌐 Python | 📅 2027-01-01
 
 </details>
 
@@ -2756,12 +2756,12 @@ Productivity, Research
 
 ### Links
 
-* [GitHub](https://github.com/OthersideAI/self-operating-computer) ⭐ 10,338 | 🐛 110 | 🌐 Python | 📅 2026-12-21
+* [GitHub](https://github.com/OthersideAI/self-operating-computer) ⭐ 10,346 | 🐛 111 | 🌐 Python | 📅 2026-12-21
 * [Web](https://www.hyperwriteai.com/self-operating-computer)
 
 </details>
 
-## [Smol developer](https://github.com/smol-ai/developer) ⭐ 12,165 | 🐛 90 | 🌐 Python | 📅 2024-04-07
+## [Smol developer](https://github.com/smol-ai/developer) ⭐ 12,163 | 🐛 90 | 🌐 Python | 📅 2024-04-07
 
 Your own junior AI developer, deployed via E2B UI
 
@@ -2849,7 +2849,7 @@ Superagent is not a single agent, but a tool that allows creating agents without
 
 ### Links
 
-* [GitHub](https://github.com/homanp/superagent) ⭐ 6,932 | 🐛 26 | 🌐 TypeScript | 📅 2026-08-25
+* [GitHub](https://github.com/homanp/superagent) ⭐ 6,935 | 🐛 24 | 🌐 TypeScript | 📅 2026-08-25
 * [Documentation](https://docs.superagent.sh/introduction)
 * [Discord](https://discord.com/invite/mhmJUTjW4b)
 * Author: [Ismail Pelaseyed](https://twitter.com/pelaseyed)
@@ -2928,7 +2928,7 @@ General purpose
 
 </details>
 
-## [SWE Agent](https://github.com/princeton-nlp/SWE-agent) ⭐ 21,051 | 🐛 207 | 🌐 Python | 📅 2026-12-21
+## [SWE Agent](https://github.com/princeton-nlp/SWE-agent) ⭐ 21,067 | 🐛 208 | 🌐 Python | 📅 2027-01-02
 
 Open-source Devin alternative
 
@@ -2961,7 +2961,7 @@ Coding, general purpose
 
 ### Links
 
-* [GitHub](https://github.com/princeton-nlp/SWE-agent) ⭐ 21,051 | 🐛 207 | 🌐 Python | 📅 2026-12-21
+* [GitHub](https://github.com/princeton-nlp/SWE-agent) ⭐ 21,067 | 🐛 208 | 🌐 Python | 📅 2027-01-02
 * [Web](https://swe-agent.com/)
 * [Demo](https://swe-agent.com/demo)
 * [Discord](https://discord.com/invite/AVEFbBn2rH)
@@ -3058,7 +3058,7 @@ A BabyAGI-inspired agent that can recall infinite memory, "thinks" before making
 
 </details>
 
-## [UFO](https://github.com/microsoft/UFO) ⭐ 10,273 | 🐛 113 | 🌐 Python | 📅 2026-10-30
+## [UFO](https://github.com/microsoft/UFO) ⭐ 10,280 | 🐛 113 | 🌐 Python | 📅 2026-10-30
 
 A UI-Focused agent on Windows OS
 
@@ -3077,7 +3077,7 @@ Multi-agent, GUI Agent
 
 ### Links
 
-* [GitHub](https://github.com/microsoft/UFO) ⭐ 10,273 | 🐛 113 | 🌐 Python | 📅 2026-10-30
+* [GitHub](https://github.com/microsoft/UFO) ⭐ 10,280 | 🐛 113 | 🌐 Python | 📅 2026-10-30
 * [Web]()
 * [Paper](https://arxiv.org/abs/2402.07939)
 
@@ -3140,7 +3140,7 @@ General purpose
 
 ### Links
 
-* [GitHub](https://github.com/MineDojo/Voyager) ⭐ 7,400 | 🐛 9 | 🌐 JavaScript | 📅 2024-04-03
+* [GitHub](https://github.com/MineDojo/Voyager) ⭐ 7,405 | 🐛 9 | 🌐 JavaScript | 📅 2024-04-03
 * [Paper - Voyager: An Open-Ended Embodied Agent with Large Language Models](https://arxiv.org/abs/2305.16291)
 * [YouTube video](https://www.youtube.com/watch?v=uTg39rNMojo)
 * [Tweet](https://twitter.com/DrJimFan/status/1662115266933972993)
@@ -3273,7 +3273,7 @@ There are four key principles that we followed when developing WrenAI:
 
 ### Links
 
-* [GitHub](https://github.com/Canner/WrenAI) ⭐ 18,659 | 🐛 225 | 🌐 Python | 📅 2026-12-30
+* [GitHub](https://github.com/Canner/WrenAI) ⭐ 18,677 | 🐛 225 | 🌐 Python | 📅 2026-12-31
 * [Web](https://www.getwren.ai/)
 * [X (Twitter)](https://x.com/getwrenai)
 * [Docs](https://docs.getwren.ai/overview/introduction)
@@ -3281,7 +3281,7 @@ There are four key principles that we followed when developing WrenAI:
 
 </details>
 
-## [XAgent](https://github.com/OpenBMB/XAgent) ⭐ 8,540 | 🐛 77 | 🌐 Python | 📅 2026-07-31
+## [XAgent](https://github.com/OpenBMB/XAgent) ⭐ 8,536 | 🐛 77 | 🌐 Python | 📅 2026-07-31
 
 Experimental LLM agent that solves various tasks
 
@@ -3315,7 +3315,7 @@ XAgent is an open-source experimental Large Language Model (LLM) driven autonomo
 
 ### Links
 
-* [GitHub Repository](https://github.com/OpenBMB/XAgent) ⭐ 8,540 | 🐛 77 | 🌐 Python | 📅 2026-07-31
+* [GitHub Repository](https://github.com/OpenBMB/XAgent) ⭐ 8,536 | 🐛 77 | 🌐 Python | 📅 2026-07-31
 * [Twitter](https://twitter.com/XAgentTeam)
 * [Discord](https://discord.gg/zncs5aQkWZ)
 * [Youtube Demo](https://www.youtube.com/watch?v=QGkpd-tsFPA)
@@ -4330,7 +4330,7 @@ Cursor is the AI-first Code Editor. Build software faster in an editor designed 
 
 ### Links
 
-* [GitHub (Issue Only)](https://github.com/getcursor/cursor) ⭐ 33,437 | 🐛 4 | 📅 2026-05-12
+* [GitHub (Issue Only)](https://github.com/getcursor/cursor) ⭐ 33,452 | 🐛 4 | 📅 2026-05-12
 * [Website](https://www.cursor.so/)
 * [Discord](https://discord.com/invite/PJEgRywgRy)
 
@@ -6387,4 +6387,4 @@ We are open-source and you can get started with E2B [here](https://docs.e2b.dev/
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
